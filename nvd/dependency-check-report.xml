@@ -4,16 +4,16 @@
         <engineVersion>12.2.0</engineVersion>
         <dataSource>
             <name>NVD API Last Checked</name>
-            <timestamp>2026-12-01T18:46:25Z</timestamp>
+            <timestamp>2026-12-08T13:01:22Z</timestamp>
         </dataSource>
         <dataSource>
             <name>NVD API Last Modified</name>
-            <timestamp>2026-12-01T18:44:34Z</timestamp>
+            <timestamp>2026-12-08T12:19:07Z</timestamp>
         </dataSource>
     </scanInfo>
     <projectInfo>
-        <name>com.github.pmonks/bvpbot 1.0.20261201</name>
-        <reportDate>2026-12-01T18:46:36.055205581Z</reportDate>
+        <name>com.github.pmonks/bvpbot 1.0.20261208</name>
+        <reportDate>2026-12-08T13:01:33.626545645Z</reportDate>
         <credits>This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov, Github Advisory Database (via NPM Audit API): https://github.com/advisories/, and the RetireJS community.</credits>
     </projectInfo>
     <dependencies>
