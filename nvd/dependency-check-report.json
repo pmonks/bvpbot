@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-08T13:01:22Z"
+                "timestamp": "2026-12-15T21:25:03Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-08T12:19:07Z"
+                "timestamp": "2026-12-15T21:24:23Z"
             }
         ]
 
 
     },
     "projectInfo": {
-        "name": "com.github.pmonks\/bvpbot 1.0.20261208",
-        "reportDate": "2026-12-08T13:01:33.626545645Z",
+        "name": "com.github.pmonks\/bvpbot 1.0.20261215",
+        "reportDate": "2026-12-15T21:25:10.797102330Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
