@@ -32,6 +32,7 @@
   [titles]
   (when titles
     (let [combined-titles (-> (s/join " 🔚 " titles)
+                              (s/replace "\u200B"            "")          ; Zero width space
                               (s/replace "&amp;"             "&")         ; Unescape select HTML entities
                               (s/replace "&amp"              "&")         ;           "
                               (s/replace "&quot;"            "\"")        ;           "
