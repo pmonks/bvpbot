@@ -202,8 +202,8 @@
           "npm": "This report may contain data retrieved from the the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
           "retirejs": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
           "ossindex": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
-            ,"NVD API Last Checked": "2026-12-15T21:25:03Z"
-            ,"NVD API Last Modified": "2026-12-15T21:24:23Z"
+            ,"NVD API Last Checked": "2026-12-22T08:40:54Z"
+            ,"NVD API Last Modified": "2026-12-22T08:19:04Z"
           }
         }
       },
@@ -258,14 +258,14 @@
              "text": "JSON and JSON SMILE encoding, fast."
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/cheshire\/cheshire\/6.1.0\/cheshire-6.1.0.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/cheshire\/cheshire\/6.2.1\/cheshire-6.2.1.jar"
           },
           "hashes": {
-            "md5": "073def678759286c8000e40e783d3d54",
-            "sha1": "d4b11693fcc54dd174e9a946531edd1313d9f767",
-            "sha256": "aee0ab6e448195aa095f22c428e20d2bc610591c54c10ec3e183dd3b081639c2"
+            "md5": "5c11d605f475f28d0cd84f087a258ce8",
+            "sha1": "2aa5d9a24642a0a5f35262497a0b4dc91ad4021f",
+            "sha256": "b71bc650eb471060b6f7bcb17cc9b84e9cfa0c5757e5c5450478189c2d31a1ad"
           },          "properties": {
-"license": "The MIT License: http:\/\/opensource.org\/licenses\/MIT",                    "id4": "pkg:maven\/cheshire\/cheshire@6.1.0"
+"license": "The MIT License: http:\/\/opensource.org\/licenses\/MIT",                    "id4": "pkg:maven\/cheshire\/cheshire@6.2.1"
           }
         }
 ,{
@@ -303,15 +303,15 @@
              "text": "Clojure core environment and runtime library."
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/clojure\/1.12.4\/clojure-1.12.4.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/clojure\/1.12.8\/clojure-1.12.8.jar"
           },
           "hashes": {
-            "md5": "c9e27ed601e1c83392c78fd9f3e7ecec",
-            "sha1": "580cd548600f63b597efea7e94c3e55be2d12537",
-            "sha256": "4b81e9ba6da38c45d9cc58023c674062b8c9f0714f33ff00ded22e6a949da177"
+            "md5": "aae8d14fdc75228bf8a94b0b44ae4cf6",
+            "sha1": "32c2ccb85e2c174b30d70472ee9486cf206143ba",
+            "sha256": "7fbd2337e34ac57cb501d1b2238ca2544535e2cd62de271d3800f8d2afcfffb7"
           },          "properties": {
-"license": "Eclipse Public License 1.0: http:\/\/opensource.org\/licenses\/eclipse-1.0.php",                    "id7": "pkg:maven\/org.clojure\/clojure@1.12.4"
-,                    "vid1": "cpe:2.3:a:clojure:clojure:1.12.4:*:*:*:*:*:*:*"
+"license": "Eclipse Public License 1.0: http:\/\/opensource.org\/licenses\/eclipse-1.0.php",                    "id7": "pkg:maven\/org.clojure\/clojure@1.12.8"
+,                    "vid1": "cpe:2.3:a:clojure:clojure:1.12.8:*:*:*:*:*:*:*"
           }
         }
 ,{
@@ -382,14 +382,14 @@
              "text": "Apache Commons Logging is a thin adapter allowing configurable bridging to other,\n    well-known logging systems."
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/commons-logging\/commons-logging\/1.3.5\/commons-logging-1.3.5.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/commons-logging\/commons-logging\/1.4.0\/commons-logging-1.4.0.jar"
           },
           "hashes": {
-            "md5": "9ca067b073153c86c2da350c0f2cdf70",
-            "sha1": "a3fcc5d3c29b2b03433aa2d2f2d2c1b1638924a1",
-            "sha256": "6d7a744e4027649fbb50895df9497d109f98c766a637062fe8d2eabbb3140ba4"
+            "md5": "954e27d33e55e587a4694d5952a0c5c6",
+            "sha1": "e8f6313365dfa0580e49c58837afc8caa9b4ce05",
+            "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
           },          "properties": {
-"license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id12": "pkg:maven\/commons-logging\/commons-logging@1.3.5"
+"license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id12": "pkg:maven\/commons-logging\/commons-logging@1.4.0"
           }
         }
 ,{
@@ -397,14 +397,14 @@
              "text": "\n    Apache Commons Validator provides the building blocks for both client-side and server-side data validation.\n    It may be used standalone or with a framework like Struts.\n  "
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/commons-validator\/commons-validator\/1.10.1\/commons-validator-1.10.1.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/commons-validator\/commons-validator\/1.11.0\/commons-validator-1.11.0.jar"
           },
           "hashes": {
-            "md5": "d618186ce8b682c51b1a7e72d11f5c88",
-            "sha1": "cdf5c2a69aad509c4db54786f19f1e1ccc471bcf",
-            "sha256": "ed74711a78d793ca37f6075e4a1e93d107233dfd20d0bb17e32bad88d38e56aa"
+            "md5": "bf97b92ea37069ad1ceb3fd80551ba6b",
+            "sha1": "48896653067f39e8c7ce919da6540ccde84746fd",
+            "sha256": "b7e1dcdc60d581de82934f4600e25af9ad9366730af1704ddcbf459e4dcc85e5"
           },          "properties": {
-"license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id13": "pkg:maven\/commons-validator\/commons-validator@1.10.1"
+"license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id13": "pkg:maven\/commons-validator\/commons-validator@1.11.0"
           }
         }
 ,{
@@ -412,14 +412,14 @@
              "text": "Facilities for async programming and communication in Clojure"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/core.async\/1.8.741\/core.async-1.8.741.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/core.async\/1.9.865\/core.async-1.9.865.jar"
           },
           "hashes": {
-            "md5": "cdd5b4b278d48a7e75138f15e90c4902",
-            "sha1": "0568d9b06541900b0dc024ca900092e6b1bde76d",
-            "sha256": "288489a4f0e580f43e1913cba842b32959ef01e2d1bc3a01db2e97c79c9c655a"
+            "md5": "1abd9d0cf73761c28fde4b96f9d93019",
+            "sha1": "acb639bb1388e1a50a0a5baa80ffd75983fcfa8e",
+            "sha256": "550de4244265f9e79a9a8682630c681a10102b2bf519fd64661e3e9f192b8284"
           },          "properties": {
-                    "id14": "pkg:maven\/org.clojure\/core.async@1.8.741"
+                    "id14": "pkg:maven\/org.clojure\/core.async@1.9.865"
           }
         }
 ,{
@@ -457,15 +457,15 @@
              "text": "Specs for clojure.core"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/core.specs.alpha\/0.4.74\/core.specs.alpha-0.4.74.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/core.specs.alpha\/0.5.81\/core.specs.alpha-0.5.81.jar"
           },
           "hashes": {
-            "md5": "ebd37b9a3c39e6b769fc1463737cb8d4",
-            "sha1": "d56a8d4c666ff8140e6d0a62d41263134be39254",
-            "sha256": "eb73ac08cf49ba840c88ba67beef11336ca554333d9408808d78946e0feb9ddb"
+            "md5": "92d54c4268dfdf005319652747b5987f",
+            "sha1": "d7a45d498f704fd17985f34980cfaff50c0ef4bc",
+            "sha256": "2d2e21a4f6864f408d89da9181c7c51b4478d7a00d3998a7dc2071c5a937bf6e"
           },          "properties": {
-"license": "Eclipse Public License 1.0: https:\/\/opensource.org\/license\/epl-1-0\/",                    "id17": "pkg:maven\/org.clojure\/core.specs.alpha@0.4.74"
-,                    "vid5": "cpe:2.3:a:alex_project:alex:0.4.74:*:*:*:*:*:*:*"
+"license": "Eclipse Public License 1.0: https:\/\/opensource.org\/license\/epl-1-0\/",                    "id17": "pkg:maven\/org.clojure\/core.specs.alpha@0.5.81"
+,                    "vid5": "cpe:2.3:a:alex_project:alex:0.5.81:*:*:*:*:*:*:*"
           }
         }
 ,{
@@ -560,14 +560,14 @@
              "text": "Simple, high-performance event-driven HTTP client+server for Clojure"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/http-kit\/http-kit\/2.8.1\/http-kit-2.8.1.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/http-kit\/http-kit\/2.9.0\/http-kit-2.9.0.jar"
           },
           "hashes": {
-            "md5": "b2e1c511125b476851ff9c6a82d4b2dc",
-            "sha1": "ddcee7f29444e13f78f4c6423e3302c39455f4cd",
-            "sha256": "05e632f9b08da3cebefd51c334ccab650b3b8bc43068443661472606b804d2f2"
+            "md5": "f9868e8f34d4430eda4c3d251aaa3f8e",
+            "sha1": "8e6c92836246c104c780c7110349974f0ea1bfc1",
+            "sha256": "f880804032fc6f02c8064431e771da1919980f51076992e3df514ceefd9c7230"
           },          "properties": {
-"license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.html",                    "id24": "pkg:maven\/http-kit\/http-kit@2.8.1"
+"license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.html",                    "id24": "pkg:maven\/http-kit\/http-kit@2.9.0"
           }
         }
 ,{
@@ -575,16 +575,16 @@
              "text": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/com\/fasterxml\/jackson\/core\/jackson-core\/2.20.0\/jackson-core-2.20.0.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/com\/fasterxml\/jackson\/core\/jackson-core\/2.21.8\/jackson-core-2.21.8.jar"
           },
           "hashes": {
-            "md5": "3536b524a7106dae1b4feb71e6f5ff74",
-            "sha1": "3c97f7fad069f7cfae639d790bd93d6a0b2dff31",
-            "sha256": "bc0cf46075877201f8406ee7de2741ae7df6c066f5f0457bd80632a718c06e72"
+            "md5": "7a0e2423b9aaed68f0ad866c98074edc",
+            "sha1": "6343fa08a059a4f5afa7411c8c04652f2880d69b",
+            "sha256": "604ef7765013daf5cde192e40bc4c8412c4ca93f4aaf7bf8e9a62fad1e1026bb"
           },          "properties": {
-"license": "The Apache Software License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id25": "pkg:maven\/com.fasterxml.jackson.core\/jackson-core@2.20.0"
-,                    "vid6": "cpe:2.3:a:fasterxml:jackson-core:2.20.0:*:*:*:*:*:*:*"
-,                    "vid7": "cpe:2.3:a:fasterxml:jackson-modules-java8:2.20.0:*:*:*:*:*:*:*"
+"license": "The Apache Software License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id25": "pkg:maven\/com.fasterxml.jackson.core\/jackson-core@2.21.8"
+,                    "vid6": "cpe:2.3:a:fasterxml:jackson-core:2.21.8:*:*:*:*:*:*:*"
+,                    "vid7": "cpe:2.3:a:fasterxml:jackson-modules-java8:2.21.8:*:*:*:*:*:*:*"
           }
         }
 ,{
@@ -592,15 +592,15 @@
              "text": "Support for reading and writing Concise Binary Object Representation\n([CBOR](https:\/\/www.rfc-editor.org\/info\/rfc7049)\nencoded data using Jackson abstractions (streaming API, data binding, tree model)\n  "
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/com\/fasterxml\/jackson\/dataformat\/jackson-dataformat-cbor\/2.20.0\/jackson-dataformat-cbor-2.20.0.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/com\/fasterxml\/jackson\/dataformat\/jackson-dataformat-cbor\/2.21.8\/jackson-dataformat-cbor-2.21.8.jar"
           },
           "hashes": {
-            "md5": "d7d1d6cba1ee620ac11b84c0cb76a52f",
-            "sha1": "c10e9032bec62df3089ca1cbdef43a1453aca261",
-            "sha256": "ab075616cbd67f5676f89825ec9c8bc7b54c84dbe934b162145b34172370b5d6"
+            "md5": "e8bf8904d12cd0735c4de7917b38baa6",
+            "sha1": "8ed6e9e49b6f9494eb77ead28f7d2536ec275558",
+            "sha256": "e0adc690d27aa73a7563726c9ed5d33c018f3eb6f16a0f139d315b54f71b53fa"
           },          "properties": {
-"license": "The Apache Software License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id26": "pkg:maven\/com.fasterxml.jackson.dataformat\/jackson-dataformat-cbor@2.20.0"
-,                    "vid8": "cpe:2.3:a:fasterxml:jackson-dataformats-binary:2.20.0:*:*:*:*:*:*:*"
+"license": "The Apache Software License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id26": "pkg:maven\/com.fasterxml.jackson.dataformat\/jackson-dataformat-cbor@2.21.8"
+,                    "vid8": "cpe:2.3:a:fasterxml:jackson-dataformats-binary:2.21.8:*:*:*:*:*:*:*"
           }
         }
 ,{
@@ -652,14 +652,14 @@
              "text": "JCL 1.2 implemented over SLF4J"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/jcl-over-slf4j\/2.0.17\/jcl-over-slf4j-2.0.17.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/jcl-over-slf4j\/2.0.20\/jcl-over-slf4j-2.0.20.jar"
           },
           "hashes": {
-            "md5": "4fcd46ca51e55b9fd9b0db34474927e0",
-            "sha1": "76ea503eb688f06556a9ba69995d7eab63e34531",
-            "sha256": "affd06771589ebfe454bb11315a4f466ecaa135b95f3e7939534cf1d2fd7064c"
+            "md5": "4a2f67a3feba29618916f8ccbd3dab18",
+            "sha1": "7cb2437e20d244474b1c5a50747e4b376e9a2daf",
+            "sha256": "32f95628a4baa60ea8a5b052c8cb6e51d07b0fee3e6092414070874f69daf710"
           },          "properties": {
-"license": "Apache-2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id30": "pkg:maven\/org.slf4j\/jcl-over-slf4j@2.0.17"
+"license": "Apache-2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id30": "pkg:maven\/org.slf4j\/jcl-over-slf4j@2.0.20"
           }
         }
 ,{
@@ -685,14 +685,14 @@
              "text": "JUL to SLF4J bridge"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/jul-to-slf4j\/2.0.17\/jul-to-slf4j-2.0.17.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/jul-to-slf4j\/2.0.20\/jul-to-slf4j-2.0.20.jar"
           },
           "hashes": {
-            "md5": "a42936c56611e4794c42908fb3d3a647",
-            "sha1": "524cb6ccc2b68a57604750e1ab8b13b5a786a6aa",
-            "sha256": "a7afcd23b9cfd1475e55c94f943b808c5922035e7e2c2a5c65a487a4106bc538"
+            "md5": "f853422b1400b2631e79edcee8067833",
+            "sha1": "f227b76739ea6a0e014478659d72bdc455fd7fd2",
+            "sha256": "062249d0677a0e08039120a2292a8db064c69d04282bf562af2e54c53ff06976"
           },          "properties": {
-"license": "https:\/\/opensource.org\/license\/mit",                    "id32": "pkg:maven\/org.slf4j\/jul-to-slf4j@2.0.17"
+"license": "https:\/\/opensource.org\/license\/mit",                    "id32": "pkg:maven\/org.slf4j\/jul-to-slf4j@2.0.20"
           }
         }
 ,{
@@ -715,14 +715,14 @@
              "text": "Log4j implemented over SLF4J"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/log4j-over-slf4j\/2.0.17\/log4j-over-slf4j-2.0.17.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/log4j-over-slf4j\/2.0.20\/log4j-over-slf4j-2.0.20.jar"
           },
           "hashes": {
-            "md5": "ec3cf11fe022ffd852ab84e9b8b69a96",
-            "sha1": "55e55c79a0b89ccc9e411049005c02b7514e0cf9",
-            "sha256": "cbf30eaf95357ab7babf9be123da9cc702f0fe83b23392b7a62589d60b5862d1"
+            "md5": "2f47d24c34497fdef640b4b424b82c72",
+            "sha1": "636356b418221d382b971d1a8dc4ac6bf7dcc32f",
+            "sha256": "0b71e5dde20a8ed3319e129892e7278a25108f38d425788d345f060d0e8842bb"
           },          "properties": {
-"license": "Apache-2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id34": "pkg:maven\/org.slf4j\/log4j-over-slf4j@2.0.17"
+"license": "Apache-2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt",                    "id34": "pkg:maven\/org.slf4j\/log4j-over-slf4j@2.0.20"
           }
         }
 ,{
@@ -730,15 +730,15 @@
              "text": "logback-core module"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/ch\/qos\/logback\/logback-core\/1.5.22\/logback-core-1.5.22.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/ch\/qos\/logback\/logback-core\/1.6.10\/logback-core-1.6.10.jar"
           },
           "hashes": {
-            "md5": "a001d8dfa6910cbeb38fa7714778a046",
-            "sha1": "7c3ee4420b36bd499fa4f9f18a81d54a64fe0218",
-            "sha256": "7561b7a525364612966ff3823f8c62a81a3262742d455301f479273ef55570b8"
+            "md5": "5de1175e1a0da90d2cf5f3fc7c0c0d29",
+            "sha1": "a5d26ddbea9b1b6d1939d111536725e85bad1da0",
+            "sha256": "9660e4e3d62e0f10624c1e0ed441870d3af656a95e2a69adf6a96ee011151957"
           },          "properties": {
-"license": "http:\/\/www.eclipse.org\/legal\/epl-v10.html, http:\/\/www.gnu.org\/licenses\/old-licenses\/lgpl-2.1.html",                    "id35": "pkg:maven\/ch.qos.logback\/logback-core@1.5.22"
-,                    "vid14": "cpe:2.3:a:qos:logback:1.5.22:*:*:*:*:*:*:*"
+"license": "https:\/\/www.eclipse.org\/legal\/epl-v20.html, https:\/\/www.gnu.org\/licenses\/old-licenses\/lgpl-2.1.html",                    "id35": "pkg:maven\/ch.qos.logback\/logback-core@1.6.10"
+,                    "vid14": "cpe:2.3:a:qos:logback:1.6.10:*:*:*:*:*:*:*"
           }
         }
 ,{
@@ -761,14 +761,14 @@
              "text": "managing Clojure and ClojureScript app state since (reset)"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/mount\/mount\/0.1.23\/mount-0.1.23.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/mount\/mount\/0.1.24\/mount-0.1.24.jar"
           },
           "hashes": {
-            "md5": "e05e8dfcf58c72d3076f4a445b4dcba4",
-            "sha1": "8d25e82c18c07d90a365dbab7abc9ac88d464f58",
-            "sha256": "cf71918bc8e44098d9b58a962a9d7a52d38dd1e92fb9149d347aaf35e54a82be"
+            "md5": "21414bc1be1fc62938b57207a0e06fa2",
+            "sha1": "d355ac436c085bc7dc9ddb7461c2ec1bec86df16",
+            "sha256": "3e32e419068ec794b5562f1a7987c483140785bc132c101495fa519aa3783f9b"
           },          "properties": {
-"license": "Eclipse Public License: http:\/\/www.eclipse.org\/legal\/epl-v10.html",                    "id37": "pkg:maven\/mount\/mount@0.1.23"
+"license": "Eclipse Public License: http:\/\/www.eclipse.org\/legal\/epl-v10.html",                    "id37": "pkg:maven\/mount\/mount@0.1.24"
           }
         }
 ,{
@@ -791,14 +791,14 @@
              "text": "The slf4j API"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/slf4j-api\/2.0.17\/slf4j-api-2.0.17.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/slf4j\/slf4j-api\/2.0.20\/slf4j-api-2.0.20.jar"
           },
           "hashes": {
-            "md5": "b6480d114a23683498ac3f746f959d2f",
-            "sha1": "d9e58ac9c7779ba3bf8142aff6c830617a7fe60f",
-            "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+            "md5": "a7a6798aa78b29152479f89565f57446",
+            "sha1": "7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6",
+            "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
           },          "properties": {
-"license": "https:\/\/opensource.org\/license\/mit",                    "id39": "pkg:maven\/org.slf4j\/slf4j-api@2.0.17"
+"license": "https:\/\/opensource.org\/license\/mit",                    "id39": "pkg:maven\/org.slf4j\/slf4j-api@2.0.20"
           }
         }
 ,{
@@ -806,14 +806,14 @@
              "text": "Specification of data and functions"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/spec.alpha\/0.5.238\/spec.alpha-0.5.238.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/spec.alpha\/0.6.249\/spec.alpha-0.6.249.jar"
           },
           "hashes": {
-            "md5": "9f5ea5239dc04d6a8115add1e4f5f23a",
-            "sha1": "4eb5dea521c4e6e1f68c2c47517f14a922003e60",
-            "sha256": "94cd99b6ea639641f37af4860a643b6ed399ee5a8be5d717cff0b663c8d75077"
+            "md5": "48d509f9bb752d41017b30dcd5f86587",
+            "sha1": "adc033378b9f8b8760c4b239e15ac46ec2cdf803",
+            "sha256": "022d864baa5d943c19ed9d5858f1909a66029ccaf88396e391a5236f6e5c5364"
           },          "properties": {
-"license": "Eclipse Public License 1.0: https:\/\/opensource.org\/license\/epl-1-0\/",                    "id40": "pkg:maven\/org.clojure\/spec.alpha@0.5.238"
+"license": "Eclipse Public License 1.0: https:\/\/opensource.org\/license\/epl-1-0\/",                    "id40": "pkg:maven\/org.clojure\/spec.alpha@0.6.249"
           }
         }
 ,{
@@ -866,39 +866,45 @@
              "text": "Additional jvm-specific passes for tools.analyzer"
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/tools.analyzer.jvm\/1.3.2\/tools.analyzer.jvm-1.3.2.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/tools.analyzer.jvm\/1.3.3\/tools.analyzer.jvm-1.3.3.jar"
           },
           "hashes": {
-            "md5": "9e5a388bc9ef6f9ab6e3643df0cb45a5",
-            "sha1": "0cf3cb32a9c0d5292645c8ba760f5e502fa0125e",
-            "sha256": "d8a2d59205a21281f305f3d5439ffc302182c307f9be962a76ce814a6620693d"
+            "md5": "9724a2388b5b1b407b77d07ea33e48f5",
+            "sha1": "82333a6dfdaa6adc1f8218d88cf260854110e3dd",
+            "sha256": "71e270944ed3953643f8b6f6620351c7586b7430108885e2fbf0811454632431"
           },          "properties": {
-                    "id44": "pkg:maven\/org.clojure\/tools.analyzer.jvm@1.3.2"
+                    "id44": "pkg:maven\/org.clojure\/tools.analyzer.jvm@1.3.3"
           }
         }
 ,{
+          "description": {
+             "text": "Command-line processing tools for Clojure."
+          },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/tools.cli\/1.2.245\/tools.cli-1.2.245.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/tools.cli\/1.4.256\/tools.cli-1.4.256.jar"
           },
           "hashes": {
-            "md5": "fb5b5609d0642b5f8e32017214185c34",
-            "sha1": "3c06e80cae3c5162f60fa7c49e1f8b227396f80b",
-            "sha256": "7f100dc125c744e8038524d286ec22a18bfed14c42e7e1b66500e8c3d432c151"
+            "md5": "c43c8c788f5634c6ecb6fe4bb8718f60",
+            "sha1": "8dc445a24ba52c83d32032cff787180cde52f9a9",
+            "sha256": "2a2d1769aa5ced5aa40e92c8ff568ea2751398b0ea45520308774ec2317abcee"
           },          "properties": {
-                    "id45": "pkg:maven\/org.clojure\/tools.cli@1.2.245"
+                    "id45": "pkg:maven\/org.clojure\/tools.cli@1.4.256"
           }
         }
 ,{
+          "description": {
+             "text": "Clojure logging API."
+          },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/tools.logging\/1.3.0\/tools.logging-1.3.0.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/tools.logging\/1.3.2\/tools.logging-1.3.2.jar"
           },
           "hashes": {
-            "md5": "b6b3c2ffeb27a25eab2d6e0e3a6e6b57",
-            "sha1": "07d45477c1b61230b0d1fcf36afccc02155a4b32",
-            "sha256": "826969b78d9ada327de6b7da0f176457d95614fa38c280326610f31a6b515c91"
+            "md5": "3c633a86d3b840262ae0613d5d7fef25",
+            "sha1": "4694c528335a6e218c5e449a5f4f909b986f22d4",
+            "sha256": "2468ca9e5d9fa536a4c9826cf3c572897d528f666444d76b87981ed34264bbfc"
           },          "properties": {
-                    "id46": "pkg:maven\/org.clojure\/tools.logging@1.3.0"
-,                    "vid15": "cpe:2.3:a:alex_project:alex:1.3.0:*:*:*:*:*:*:*"
+                    "id46": "pkg:maven\/org.clojure\/tools.logging@1.3.2"
+,                    "vid15": "cpe:2.3:a:alex_project:alex:1.3.2:*:*:*:*:*:*:*"
           }
         }
 ,{
